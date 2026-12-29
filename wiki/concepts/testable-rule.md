@@ -1,0 +1,23 @@
+---
+title: "Testable rule"
+summary: "A rule needs entry, stop or invalidation, target or exit, and asset plus timeframe to be testable."
+sources: [trading/buffy-notes.md, trading/backtest-methods.md, trading/backtest-summary.md]
+tags: [trading]
+---
+
+A rule needs all four parts to be testable:
+
+1. Entry.
+2. Stop or invalidation.
+3. Target or exit.
+4. Asset plus timeframe.
+
+Without them it is an opinion, not a strategy.
+
+The backtest spec marks each rule block with a one-line `basis` that names the transcript sentence or the plain reading chosen. `rule_source` is `quoted`, `inferred` or `mixed`. Mixed and inferred rules are our reading of the creator's words, so the result judges our reading as much as the creator's claim.
+
+Of 15 shortlist claims, 7 were tested and 8 were blocked. Five blocked claims had `blocker: rule` because the rule detail was missing. For example, a transcript that names BOS, CHoCH and order blocks but does not define swing pivots, confirmation or order-block detection cannot be fixed without guessing. Other blocked examples use discretionary zones or a custom indicator described only in words.
+
+Blocked rows are not results. A claim is `status: ready` only when every needed rule has a basis.
+
+Examples of testable pages: [[btc-daily-outside-bar]], [[macd-triple-divergence]] and [[btc-1h-ema-adx-stoch-rsi]]. See [[backtest-summary]] and [[backtest-methods]].
