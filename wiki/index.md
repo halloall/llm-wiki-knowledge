@@ -5,11 +5,16 @@
 ## concepts
 
 - [Cost-aware testing](concepts/cost-aware-testing.md): Keep fees and slippage in every test, because high-frequency rules can die from costs alone.
+- [Engine blocks worth having](concepts/engine-blocks.md): Reusable backtest rule blocks built for real claims, with their constants and the test results they produced.
+- [Judging a backtest fairly](concepts/judging-a-backtest.md): Five checks that keep a backtest honest: random-entry control, walk-forward, costs, a 20-trade minimum and the multiple-testing count.
 - [Multiple testing](concepts/multiple-testing.md): The more claims you test, the more likely one looks good by luck, so the bar must rise with the number of tries.
 - [Out-of-sample testing](concepts/out-of-sample-testing.md): Split the data in time and check whether a rule still works on the part it was not fitted to.
 - [Random-entry control](concepts/random-entry-control.md): Compare a rule against random entry dates with the same trade count, hold times and stop fractions.
 - [Same-bar stop-first rule](concepts/same-bar-stop-first.md): When a stop and a target are both touched in one bar, the backtest assumes the stop is hit first.
 - [Testable rule](concepts/testable-rule.md): A rule needs entry, stop or invalidation, target or exit, and asset plus timeframe to be testable.
+- [Testing a trading rule from a video or blog](concepts/testing-a-trading-rule.md): How to turn a spoken or written rule into an executable spec, and why most published rules cannot be tested as stated.
+- [Two evidence tracks: the rule test and the forward call](concepts/two-evidence-tracks.md): Backtest bands score executable rules; forward bands score dated calls, and the two verdicts can disagree.
+- [What creators leave out](concepts/what-creators-leave-out.md): The missing-parameter patterns that block backtests, with counts from the blocked-spec table and a checklist for creators.
 
 ## entities
 
