@@ -5,3 +5,18 @@
 ## Sources to ingest
 
 - [raw/tools/youtube-download-sources.md](../raw/tools/youtube-download-sources.md)
+
+## Fix
+
+- No page named `backtest-methods`, linked from [Cost-aware testing](concepts/cost-aware-testing.md), [Multiple testing](concepts/multiple-testing.md), [Out-of-sample testing](concepts/out-of-sample-testing.md), [Random-entry control](concepts/random-entry-control.md), [Same-bar stop-first rule](concepts/same-bar-stop-first.md), [Testable rule](concepts/testable-rule.md).
+- No page named `backtest-results`, linked from [Cost-aware testing](concepts/cost-aware-testing.md).
+- No page named `backtest-summary`, linked from [Testable rule](concepts/testable-rule.md).
+- No page named `btc-1h-ema-adx-stoch-rsi`, linked from [Random-entry control](concepts/random-entry-control.md), [Testable rule](concepts/testable-rule.md).
+- No page named `btc-daily-outside-bar`, linked from [Multiple testing](concepts/multiple-testing.md), [Out-of-sample testing](concepts/out-of-sample-testing.md), [Random-entry control](concepts/random-entry-control.md), [Testable rule](concepts/testable-rule.md).
+- No page named `buy-every-day-control`, linked from [Out-of-sample testing](concepts/out-of-sample-testing.md), [Random-entry control](concepts/random-entry-control.md).
+- No page named `channel-scoring`, linked from [Multiple testing](concepts/multiple-testing.md).
+- No page named `macd-triple-divergence`, linked from [Cost-aware testing](concepts/cost-aware-testing.md), [Multiple testing](concepts/multiple-testing.md), [Testable rule](concepts/testable-rule.md).
+- No page named `scoring`, linked from [Multiple testing](concepts/multiple-testing.md).
+- No page named `tsla-qullamaggie-partial-sell`, linked from [Out-of-sample testing](concepts/out-of-sample-testing.md).
+- No page links to: [Testable rule](concepts/testable-rule.md).
+- Links to no other page: [Testable rule](concepts/testable-rule.md).

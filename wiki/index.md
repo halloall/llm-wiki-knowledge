@@ -2,4 +2,11 @@
 
 # Index
 
-No pages yet.
+## concepts
+
+- [Cost-aware testing](concepts/cost-aware-testing.md): Keep fees and slippage in every test, because high-frequency rules can die from costs alone.
+- [Multiple testing](concepts/multiple-testing.md): The more claims you test, the more likely one looks good by luck, so the bar must rise with the number of tries.
+- [Out-of-sample testing](concepts/out-of-sample-testing.md): Split the data in time and check whether a rule still works on the part it was not fitted to.
+- [Random-entry control](concepts/random-entry-control.md): Compare a rule against random entry dates with the same trade count, hold times and stop fractions.
+- [Same-bar stop-first rule](concepts/same-bar-stop-first.md): When a stop and a target are both touched in one bar, the backtest assumes the stop is hit first.
+- [Testable rule](concepts/testable-rule.md): A rule needs entry, stop or invalidation, target or exit, and asset plus timeframe to be testable.
