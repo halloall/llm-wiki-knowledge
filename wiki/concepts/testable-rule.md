@@ -20,4 +20,4 @@ Of 15 shortlist claims, 7 were tested and 8 were blocked. Five blocked claims ha
 
 Blocked rows are not results. A claim is `status: ready` only when every needed rule has a basis.
 
-Examples of testable pages: [[btc-daily-outside-bar]], [[macd-triple-divergence]] and [[btc-1h-ema-adx-stoch-rsi]]. See [[backtest-summary]] and [[backtest-methods]].
+Examples of testable pages: [[btc-daily-outside-bar]], [[macd-triple-divergence]] and [[btc-1h-ema-adx-stoch-rsi]]. See [[testing-a-trading-rule]] for the full method and the six parts (asset, timeframe, entry, exit, stop and direction). See [[backtest-summary]] and [[backtest-methods]].

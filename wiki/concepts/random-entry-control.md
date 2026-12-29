@@ -15,4 +15,4 @@ The result of a rule is the percentile of real trades that beat the random runs.
 - [[buy-every-day-control]]: 41.5th percentile. The exit rule drove the result, not the daily entry.
 - [[btc-1h-ema-adx-stoch-rsi]]: 36.5th percentile, worse than random.
 
-A high win rate alone often comes from the exit rule. Compare a rule against random entries with the same number of trades and hold time before you trust it. See [[multiple-testing]] for why a high percentile gets weaker when many claims are tested, and [[backtest-methods]] for the method.
+A high win rate alone often comes from the exit rule. Compare a rule against random entries with the same number of trades and hold time before you trust it. See [[multiple-testing]] for why a high percentile gets weaker when many claims are tested, [[judging-a-backtest]] for the full set of fairness checks, and [[backtest-methods]] for the method.

@@ -1,5 +1,9 @@
 # Log
 
+## 2026-12-29 ingest: Lessons from youtube-trading-credibility
+
+Added pages [[testing-a-trading-rule]], [[engine-blocks]], [[judging-a-backtest]], [[two-evidence-tracks]] and [[what-creators-leave-out]] from the public source repo https://github.com/halloall/youtube-trading-credibility; updated [[overview]] and linked method pages.
+
 ## 2026-12-29 ingest: YouTube download sources
 
 Added source `tools/youtube-download-sources.md` and pages [[yt-dlp-free-proxy]], [[monosans-proxy-list]], [[proxifly-list]], [[faster-whisper]] and [[apify-transcripts]].
