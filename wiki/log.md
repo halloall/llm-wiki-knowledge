@@ -1,5 +1,25 @@
 # Log
 
+## 2026-12-29 ingest: YouTube download sources
+
+Added source `tools/youtube-download-sources.md` and pages [[yt-dlp-free-proxy]], [[monosans-proxy-list]], [[proxifly-list]], [[faster-whisper]] and [[apify-transcripts]].
+
+## 2026-12-29 ingest: Scoring rules
+
+Added source `trading/scoring.md` and synthesis [[channel-scoring]] on the red, black and gray bands.
+
+## 2026-12-29 ingest: Backtest summary
+
+Added source `trading/backtest-summary.md`, rule pages [[btc-daily-outside-bar]], [[macd-triple-divergence]], [[btc-1h-ema-adx-stoch-rsi]], [[buy-every-day-control]] and [[tsla-qullamaggie-partial-sell]], and [[backtest-results]].
+
+## 2026-12-29 ingest: Backtest methods
+
+Added source `trading/backtest-methods.md` and method pages [[out-of-sample-testing]], [[random-entry-control]], [[multiple-testing]], [[cost-aware-testing]], [[testable-rule]] and [[same-bar-stop-first]].
+
+## 2026-12-29 ingest: Buffy notes
+
+Added source `trading/buffy-notes.md` and the tool page [[smailpro]]; linked the notes to the tested rules, methods and tools.
+
 ## 2026-12-29 setup: empty wiki
 
 Created from the llm-wiki-lite template. Purpose, scope and source folders are set in `purpose.md`. No pages yet.

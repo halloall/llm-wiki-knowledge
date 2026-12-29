@@ -1,3 +1,10 @@
 # Knowledge wiki
 
-What we learned while building and testing trading ideas: strategies that held up, strategies that failed, fundamentals, thinking tools and software. See [[index|the index]] for every page.
+What we learned while building and testing trading ideas: tested trading rules, method lessons, tools and thinking tools. See [[index|the index]] for every page.
+
+- **Tested rules:** of seven done backtests on 2026-12-29, only [[btc-daily-outside-bar]] held up so far. [[macd-triple-divergence]], [[btc-1h-ema-adx-stoch-rsi]] and [[tsla-qullamaggie-partial-sell]] failed, and [[buy-every-day-control]] shows how the exit rule can carry a result. Start with [[backtest-results]].
+- **Method lessons:** [[out-of-sample-testing]], [[random-entry-control]], [[multiple-testing]], [[cost-aware-testing]], [[testable-rule]] and [[same-bar-stop-first]].
+- **Scoring:** [[channel-scoring]] explains the red, black and gray bands and why 投机实验室 scored black after six tested claims.
+- **Tools:** [[yt-dlp-free-proxy]], [[monosans-proxy-list]], [[proxifly-list]], [[faster-whisper]], [[apify-transcripts]] and [[smailpro]].
+
+The wiki started from the [[buffy-notes]], [[backtest-methods]], [[backtest-summary]], [[scoring]] and [[youtube-download-sources]] sources. Nothing here is investment advice.
