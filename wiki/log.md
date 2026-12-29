@@ -1,9 +1,5 @@
 # Log
 
-## 2026-12-26 ingest: LLM Wiki, the desktop app
+## 2026-12-29 setup: empty wiki
 
-Added the app, knowledge graph and relevance pages. Opened a question about index size.
-
-## 2026-12-26 ingest: The LLM wiki pattern
-
-Created the wiki with its first pages.
+Created from the llm-wiki-lite template. Purpose, scope and source folders are set in `purpose.md`. No pages yet.

@@ -1,24 +1,10 @@
-# LLM Wiki Lite
+# LLM Wiki: Knowledge
 
-A wiki that your AI agent writes and GitHub runs. Give the agent articles, papers and notes. It turns them into linked pages, and GitHub Actions publishes them as a website with search and a knowledge graph.
+My knowledge wiki: tested trading strategies, fundamentals, ways of thinking and useful tools. My AI agent writes the pages, and GitHub Actions publishes them as a website with search and a knowledge graph.
 
-There is nothing to install, no server, and no API key to set up.
+**[See the site](https://halloall.github.io/llm-wiki-knowledge/)**
 
-**[See the example site](https://halloall.github.io/llm-wiki-lite/)**
-
-## Start
-
-1. Click **Use this template > Create a new repository**.
-2. Send your agent this message, with your own link:
-
-   > Set up my wiki: https://github.com/YOU/YOUR-WIKI. Follow AGENTS.md.
-
-The agent asks what the wiki is for and whether you want a website, then does the rest. It needs permission to push to the repo, as Claude Code, Codex and similar agents can have.
-
-If it can't turn on the website for you, choose **Settings > Pages > Source: GitHub Actions**, then run the **Wiki** workflow from the Actions tab.
-
-> [!IMPORTANT]
-> The website is public, even when the repo is private. A public repo also exposes everything in `raw/`, so don't put private or copyrighted files there. GitHub Pages for private repos needs a paid plan. Without the website, everything else still works.
+Built from [llm-wiki-lite](https://github.com/halloall/llm-wiki-lite).
 
 ## Use
 
