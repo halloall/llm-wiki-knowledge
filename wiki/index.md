@@ -10,3 +10,17 @@
 - [Random-entry control](concepts/random-entry-control.md): Compare a rule against random entry dates with the same trade count, hold times and stop fractions.
 - [Same-bar stop-first rule](concepts/same-bar-stop-first.md): When a stop and a target are both touched in one bar, the backtest assumes the stop is hit first.
 - [Testable rule](concepts/testable-rule.md): A rule needs entry, stop or invalidation, target or exit, and asset plus timeframe to be testable.
+
+## entities
+
+- [Apify YouTube transcripts](entities/apify-transcripts.md): An Apify actor that returns YouTube captions for about $0.00276 per transcript.
+- [BTC 1h long: EMA, ADX and Stoch RSI](entities/btc-1h-ema-adx-stoch-rsi.md): A BTC 1h long with a 4h 200 EMA filter, ADX above 50 and a Stoch RSI cross failed in the 2026-12-29 test.
+- [BTC daily outside bar](entities/btc-daily-outside-bar.md): A BTC daily outside bar with next-open entry and an ATR stop is the only tested claim that held up, as of 2026-12-29.
+- [Buy-every-day control](entities/buy-every-day-control.md): A buy-every-day benchmark with the same stop and target shows the exit rule drove the result, not the daily entry.
+- [faster-whisper](entities/faster-whisper.md): A local speech-to-text tool that turns downloaded Chinese or other audio into text on CPU.
+- [MACD triple divergence](entities/macd-triple-divergence.md): MACD triple divergence from 投机实验室 failed on BTC 15m and 4h in the 2026-12-29 tests.
+- [monosans proxy list](entities/monosans-proxy-list.md): A free proxy list of HTTP and SOCKS proxies that re-checks itself hourly and sorts by speed.
+- [proxifly free proxy list](entities/proxifly-list.md): A free proxy list for HTTP proxies on jsDelivr, updated every 5 minutes.
+- [smailpro](entities/smailpro.md): A free temporary email service for sign-ups, not for anything you want to keep.
+- [TSLA Qullamaggie partial sell](entities/tsla-qullamaggie-partial-sell.md): Qullamaggie-style partial sells on TSLA daily won in-sample but lost 5.38% out-of-sample in the 2026-12-29 test.
+- [yt-dlp through a free proxy](entities/yt-dlp-free-proxy.md): Download public YouTube audio from a cloud machine with yt-dlp through a free HTTP proxy, with no key and no cost.

@@ -2,21 +2,18 @@
 
 # To do
 
-## Sources to ingest
-
-- [raw/tools/youtube-download-sources.md](../raw/tools/youtube-download-sources.md)
-
 ## Fix
 
-- No page named `backtest-methods`, linked from [Cost-aware testing](concepts/cost-aware-testing.md), [Multiple testing](concepts/multiple-testing.md), [Out-of-sample testing](concepts/out-of-sample-testing.md), [Random-entry control](concepts/random-entry-control.md), [Same-bar stop-first rule](concepts/same-bar-stop-first.md), [Testable rule](concepts/testable-rule.md).
+- No page named `backtest-methods`, linked from [Cost-aware testing](concepts/cost-aware-testing.md), [Multiple testing](concepts/multiple-testing.md), [Out-of-sample testing](concepts/out-of-sample-testing.md), [Random-entry control](concepts/random-entry-control.md), [Same-bar stop-first rule](concepts/same-bar-stop-first.md), [Testable rule](concepts/testable-rule.md), [BTC daily outside bar](entities/btc-daily-outside-bar.md), [MACD triple divergence](entities/macd-triple-divergence.md).
 - No page named `backtest-results`, linked from [Cost-aware testing](concepts/cost-aware-testing.md).
-- No page named `backtest-summary`, linked from [Testable rule](concepts/testable-rule.md).
-- No page named `btc-1h-ema-adx-stoch-rsi`, linked from [Random-entry control](concepts/random-entry-control.md), [Testable rule](concepts/testable-rule.md).
-- No page named `btc-daily-outside-bar`, linked from [Multiple testing](concepts/multiple-testing.md), [Out-of-sample testing](concepts/out-of-sample-testing.md), [Random-entry control](concepts/random-entry-control.md), [Testable rule](concepts/testable-rule.md).
-- No page named `buy-every-day-control`, linked from [Out-of-sample testing](concepts/out-of-sample-testing.md), [Random-entry control](concepts/random-entry-control.md).
+- No page named `backtest-summary`, linked from [Testable rule](concepts/testable-rule.md), [BTC 1h long: EMA, ADX and Stoch RSI](entities/btc-1h-ema-adx-stoch-rsi.md), [BTC daily outside bar](entities/btc-daily-outside-bar.md), [Buy-every-day control](entities/buy-every-day-control.md), [MACD triple divergence](entities/macd-triple-divergence.md), [TSLA Qullamaggie partial sell](entities/tsla-qullamaggie-partial-sell.md).
+- No page named `buffy-notes`, linked from [smailpro](entities/smailpro.md).
 - No page named `channel-scoring`, linked from [Multiple testing](concepts/multiple-testing.md).
-- No page named `macd-triple-divergence`, linked from [Cost-aware testing](concepts/cost-aware-testing.md), [Multiple testing](concepts/multiple-testing.md), [Testable rule](concepts/testable-rule.md).
 - No page named `scoring`, linked from [Multiple testing](concepts/multiple-testing.md).
-- No page named `tsla-qullamaggie-partial-sell`, linked from [Out-of-sample testing](concepts/out-of-sample-testing.md).
-- No page links to: [Testable rule](concepts/testable-rule.md).
-- Links to no other page: [Testable rule](concepts/testable-rule.md).
+- No page named `youtube-download-sources`, linked from [Apify YouTube transcripts](entities/apify-transcripts.md), [faster-whisper](entities/faster-whisper.md), [monosans proxy list](entities/monosans-proxy-list.md), [proxifly free proxy list](entities/proxifly-list.md), [yt-dlp through a free proxy](entities/yt-dlp-free-proxy.md).
+- No page links to: [smailpro](entities/smailpro.md).
+- Links to no other page: [smailpro](entities/smailpro.md).
+
+## Ideas (optional)
+
+- Loosely connected group, may need more links or sources: [Cost-aware testing](concepts/cost-aware-testing.md), [Same-bar stop-first rule](concepts/same-bar-stop-first.md), [Testable rule](concepts/testable-rule.md), [BTC 1h long: EMA, ADX and Stoch RSI](entities/btc-1h-ema-adx-stoch-rsi.md) and 2 more.
