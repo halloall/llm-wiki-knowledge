@@ -24,3 +24,16 @@
 - [smailpro](entities/smailpro.md): A free temporary email service for sign-ups, not for anything you want to keep.
 - [TSLA Qullamaggie partial sell](entities/tsla-qullamaggie-partial-sell.md): Qullamaggie-style partial sells on TSLA daily won in-sample but lost 5.38% out-of-sample in the 2026-12-29 test.
 - [yt-dlp through a free proxy](entities/yt-dlp-free-proxy.md): Download public YouTube audio from a cloud machine with yt-dlp through a free HTTP proxy, with no key and no cost.
+
+## sources
+
+- [Backtest methods and honest limits](sources/backtest-methods.md): The method document behind the backtests: multiple testing, mixed rules, same-bar stop-first, fees, sizing and data limits.
+- [Backtest summary (2026-12-29)](sources/backtest-summary.md): The results table for 15 shortlist specs: 7 done and 8 blocked, with all key metrics per claim.
+- [Buffy notes on trading tests and tools (2026-12-29)](sources/buffy-notes.md): Project notes that summarise the backtest results, method lessons, tools and thinking tools.
+- [Scoring rules, Phase 5](sources/scoring.md): The formal scoring rules that turn backtest rows into claim scores and channel bands.
+- [YouTube download sources tested from a cloud IP (2026-12-29)](sources/youtube-download-sources.md): A test report on web downloaders, keyless APIs, bots and proxies for fetching YouTube audio from a US cloud IP.
+
+## synthesis
+
+- [Backtest results across the shortlist](synthesis/backtest-results.md): One table of the seven done backtests and what the pattern of results teaches.
+- [Channel scoring and the red, black and gray bands](synthesis/channel-scoring.md): How a trading channel is scored from counted claims and why 投机实验室 scored black after six tested claims.
