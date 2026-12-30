@@ -6,6 +6,8 @@
 
 - [Cost-aware testing](concepts/cost-aware-testing.md): Keep fees and slippage in every test, because high-frequency rules can die from costs alone.
 - [Engine blocks worth having](concepts/engine-blocks.md): Reusable backtest rule blocks built for real claims, with their constants and the test results they produced.
+- [Fee sensitivity: test at two cost levels](concepts/fee-sensitivity.md): Run each rule at two fee levels and treat a rule that only works at the lower fee as weak.
+- [Forward bands: a separate track record](concepts/forward-bands.md): Score a creator's dated calls by forward return against a benchmark, with a minimum call count before trusting the band.
 - [Judging a backtest fairly](concepts/judging-a-backtest.md): Five checks that keep a backtest honest: random-entry control, walk-forward, costs, a 20-trade minimum and the multiple-testing count.
 - [Multiple testing](concepts/multiple-testing.md): The more claims you test, the more likely one looks good by luck, so the bar must rise with the number of tries.
 - [Out-of-sample testing](concepts/out-of-sample-testing.md): Split the data in time and check whether a rule still works on the part it was not fitted to.
@@ -15,6 +17,8 @@
 - [Testing a trading rule from a video or blog](concepts/testing-a-trading-rule.md): How to turn a spoken or written rule into an executable spec, and why most published rules cannot be tested as stated.
 - [Two evidence tracks: the rule test and the forward call](concepts/two-evidence-tracks.md): Backtest bands score executable rules; forward bands score dated calls, and the two verdicts can disagree.
 - [What creators leave out](concepts/what-creators-leave-out.md): The missing-parameter patterns that block backtests, with counts from the blocked-spec table and a checklist for creators.
+- [When a rule is blocked for a missing number](concepts/blocked-for-missing-number.md): When a creator never states a threshold, period, stop or asset, mark the rule blocked with the exact missing item instead of guessing.
+- [Why most spoken trading rules fail after costs](concepts/why-spoken-rules-fail.md): In a 188-spec sample most rules scored near or below the fee line, so check the random-entry percentile, not one big return.
 
 ## entities
 

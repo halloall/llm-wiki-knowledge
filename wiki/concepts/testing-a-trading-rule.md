@@ -32,6 +32,6 @@ Real counts from the public repo (2026-12-29):
 - 138 specs exist: **68 done, 5 no signal, 65 blocked**. Blocked totals: **59 rule, 3 indicator, 3 both, 0 data-only**. Blocked rows are not results.
 - In the scan-config run described in `docs/claims.md`, 4,661 stored claims were 70 `testable`, 1,010 `partly_testable` and 3,581 `not_testable`.
 
-The main blockers are missing parameters or no executable action; see [[what-creators-leave-out]] for the counts and a checklist. See [[backtest-methods]] and [[backtest-summary]] for the method and results, and [[engine-blocks]] for the blocks built to unblock real rules.
+The main blockers are missing parameters or no executable action; see [[what-creators-leave-out]] for the counts and a checklist, and [[blocked-for-missing-number]] for how to record a block. See [[backtest-methods]] and [[backtest-summary]] for the method and results, and [[engine-blocks]] for the blocks built to unblock real rules. Fee and failure lessons are on [[fee-sensitivity]] and [[why-spoken-rules-fail]].
 
 Links: [docs/claims.md](https://github.com/halloall/youtube-trading-credibility/blob/main/docs/claims.md), [docs/backtest-methods.md](https://github.com/halloall/youtube-trading-credibility/blob/main/docs/backtest-methods.md), [docs/backtest-status.md](https://github.com/halloall/youtube-trading-credibility/blob/main/docs/backtest-status.md).

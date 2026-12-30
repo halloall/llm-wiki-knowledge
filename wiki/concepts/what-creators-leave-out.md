@@ -5,7 +5,7 @@ sources: [https://github.com/halloall/youtube-trading-credibility/blob/main/docs
 tags: [trading]
 ---
 
-On 2026-12-29 the summary had **138 specs: 68 done, 5 no signal, 65 blocked**. The blocked totals were **59 rule, 3 indicator, 3 both, 0 data-only**. Blocked specs are not results. Most of the rule blockers are missing numbers or no executable action. See [[testing-a-trading-rule]] for the full method.
+On 2026-12-29 the summary had **138 specs: 68 done, 5 no signal, 65 blocked**. The blocked totals were **59 rule, 3 indicator, 3 both, 0 data-only**. Blocked specs are not results. Most of the rule blockers are missing numbers or no executable action. See [[blocked-for-missing-number]] for how to record a block and why it matters, and [[testing-a-trading-rule]] for the full method.
 
 ## Missing-parameter patterns and counts
 

@@ -5,5 +5,5 @@
 ## Ideas (optional)
 
 - Closely related but not linked: [Judging a backtest fairly](concepts/judging-a-backtest.md) and [Backtest results across the shortlist](synthesis/backtest-results.md).
+- Closely related but not linked: [Judging a backtest fairly](concepts/judging-a-backtest.md) and [Testing a trading rule from a video or blog](concepts/testing-a-trading-rule.md).
 - Closely related but not linked: [Out-of-sample testing](concepts/out-of-sample-testing.md) and [Channel scoring and the red, black and gray bands](synthesis/channel-scoring.md).
-- Closely related but not linked: [Random-entry control](concepts/random-entry-control.md) and [Channel scoring and the red, black and gray bands](synthesis/channel-scoring.md).

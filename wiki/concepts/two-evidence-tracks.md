@@ -13,7 +13,7 @@ A backtest takes one complete rule and runs it on stored history with costs. Its
 
 ## Track 2: the forward call
 
-Forward scoring judges what the creator said after the call:
+The band method is on [[forward-bands]]. Forward scoring judges what the creator said after the call:
 
 - Input: a claim with direction `long` or `short`, at least one stored daily asset, and a source date. The date comes from the claim, the video upload date, or the blog/Telegram post date. On 2026-12-29 there were **590 claim dates and 667 video dates**, 0 post, 0 missing.
 - Entry: the **open** of the first stored daily bar strictly after the call date. A call on a 2023 video is measured in 2023, not today.

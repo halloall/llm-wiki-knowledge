@@ -1,5 +1,9 @@
 # Log
 
+## 2026-12-30 ingest: Cost, failure, forward-band and blocked-rule lessons
+
+Added pages [[fee-sensitivity]], [[why-spoken-rules-fail]], [[forward-bands]] and [[blocked-for-missing-number]] from the trading-claim testing work; linked them from [[overview]] and related method pages.
+
 ## 2026-12-29 ingest: Lessons from youtube-trading-credibility
 
 Added pages [[testing-a-trading-rule]], [[engine-blocks]], [[judging-a-backtest]], [[two-evidence-tracks]] and [[what-creators-leave-out]] from the public source repo https://github.com/halloall/youtube-trading-credibility; updated [[overview]] and linked method pages.
