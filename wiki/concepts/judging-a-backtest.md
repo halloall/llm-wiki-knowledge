@@ -48,6 +48,6 @@ $$p_{adj} = \max(0, 1 - N(1 - p))$$
 
 Each extra rule tested lowers every adjusted percentile, so the bar rises for all of them. The latest summary on 2026-12-29 has **138 specs = 68 done, 5 no signal, 65 blocked**, so **N = 68**. The scorecard counts **59 tested claims** with **40,393 trades**. Testing the same rule from the same video again also costs 5 points per extra repeat, capped at 20 points per channel. See [[channel-scoring]] and [[scoring]].
 
-The current bands and scores are generated in `data/scorecards/index.md`; see [[two-evidence-tracks]] for the separate forward-call track.
+The current bands and scores are generated in `data/scorecards/index.md`; see [[red-black-grey-labels]] for the current channels and [[two-evidence-tracks]] for the separate forward-call track.
 
 Links: [docs/backtest-methods.md](https://github.com/halloall/youtube-trading-credibility/blob/main/docs/backtest-methods.md), [docs/scoring.md](https://github.com/halloall/youtube-trading-credibility/blob/main/docs/scoring.md), [data/backtest/summary.json](https://github.com/halloall/youtube-trading-credibility/blob/main/data/backtest/summary.json).

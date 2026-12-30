@@ -17,7 +17,7 @@ A forward band is a track record built from what a creator said on a dated video
 
 ## The minimum call count
 
-Build a band per horizon. With fewer than **30 scored calls**, the band is gray because there is too little data. With 30 or more calls, the band is red when mean excess return is above zero and the hit rate is at least 50%; otherwise it is black. The 30-call line is a low bar: with 30 calls the standard error of a hit rate near 50% is about 9 percentage points. Always show the call count.
+Build a band per horizon. With fewer than **30 scored calls**, the band is gray because there is too little data. With 30 or more calls, the band is red when mean excess return is above zero and the hit rate is at least 50%; otherwise it is black. The 30-call line is a low bar: with 30 calls the standard error of a hit rate near 50% is about 9 percentage points. Always show the call count. These forward bands are separate from the channel labels on [[red-black-grey-labels]].
 
 ## Why it is a separate track
 

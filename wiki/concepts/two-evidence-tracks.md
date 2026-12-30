@@ -9,7 +9,7 @@ The project keeps two separate track records for each creator. They answer diffe
 
 ## Track 1: the rule test (backtest)
 
-A backtest takes one complete rule and runs it on stored history with costs. Its result feeds the red, black or gray backtest band through the scoring rules in [[channel-scoring]] and [[judging-a-backtest]]. Latest totals: **59 tested claims**, **40,393 trades**, **68 done specs** (5 no signal, 65 blocked).
+A backtest takes one complete rule and runs it on stored history with costs. Its result feeds the red, black or gray backtest band through the scoring rules in [[channel-scoring]] and [[judging-a-backtest]]. See [[red-black-grey-labels]] for the current channels in each band. Latest totals: **59 tested claims**, **40,393 trades**, **68 done specs** (5 no signal, 65 blocked).
 
 ## Track 2: the forward call
 
