@@ -5,7 +5,7 @@ sources: [https://github.com/halloall/youtube-trading-credibility/blob/main/docs
 tags: [tools]
 ---
 
-Do not jump to audio when a video may already have a transcript. Use the cheapest, most accurate route first and save speech-to-text for last. See [[apify-transcripts]], [[faster-whisper]] and [[yt-dlp-free-proxy]].
+Do not jump to audio when a video may already have a transcript. Use the cheapest, most accurate route first and save speech-to-text for last. See [[youtube-caption-access]] for why cloud IPs get `LOGIN_REQUIRED` and why audio plus speech-to-text is slow, and [[chinese-trading-text]] for how to read Chinese transcripts. See [[apify-transcripts]], [[faster-whisper]] and [[yt-dlp-free-proxy]].
 
 ## Fallback order
 

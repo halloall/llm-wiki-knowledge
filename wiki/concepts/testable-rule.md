@@ -18,6 +18,6 @@ The backtest spec marks each rule block with a one-line `basis` that names the t
 
 Of 15 shortlist claims, 7 were tested and 8 were blocked. Five blocked claims had `blocker: rule` because the rule detail was missing. For example, a transcript that names BOS, CHoCH and order blocks but does not define swing pivots, confirmation or order-block detection cannot be fixed without guessing. Other blocked examples use discretionary zones or a custom indicator described only in words.
 
-Blocked rows are not results. A claim is `status: ready` only when every needed rule has a basis.
+Blocked rows are not results. A claim is `status: ready` only when every needed rule has a basis. When only one field is missing from a rule statement, record it with a written reason; see [[one-field-short-rules]]. The quote that supports each field stays in its original characters; see [[keep-quotes-verbatim]].
 
 Examples of testable pages: [[btc-daily-outside-bar]], [[macd-triple-divergence]] and [[btc-1h-ema-adx-stoch-rsi]]. See [[testing-a-trading-rule]] for the full method and the six parts (asset, timeframe, entry, exit, stop and direction). See [[backtest-summary]] and [[backtest-methods]].
