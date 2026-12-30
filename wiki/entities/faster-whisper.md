@@ -14,4 +14,4 @@ tags: [tools]
 - A 34-second Chinese video transcript took about 16 seconds in the owner test.
 - In the end-to-end proxy run, whisper `small` (`int8`, zh) produced 196 characters in 15 segments with `language: zh-Hans`.
 
-**Order:** use [[apify-transcripts]] captions first; for caption-less videos use [[yt-dlp-free-proxy]] audio plus whisper, with the keyed API as backup. Speech-to-text is the last resort; see [[transcript-sources]] for the full order and quality checks. See [[youtube-download-sources]].
+**Order:** use [[apify-transcripts]] captions first; for caption-less videos use [[yt-dlp-free-proxy]] audio plus whisper, with the keyed API as backup. Speech-to-text is the last resort; see [[transcript-sources]] for the full order and quality checks, and [[youtube-caption-access]] for the block that forces this fallback and its cost in time. See [[youtube-download-sources]].

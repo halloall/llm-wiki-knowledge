@@ -15,4 +15,4 @@ tags: [tools]
 
 **Limits:** one test day and one cloud IP (OVH datacenter, Hillsboro, Oregon). Only two test videos, and the 30-minute video was not requested with the paid key. Proxy yields are stochastic and vary by run.
 
-**Pages it supports:** [[yt-dlp-free-proxy]], [[monosans-proxy-list]], [[proxifly-list]], [[faster-whisper]], [[apify-transcripts]], [[free-proxy-pools]] and [[transcript-sources]].
+**Pages it supports:** [[yt-dlp-free-proxy]], [[monosans-proxy-list]], [[proxifly-list]], [[faster-whisper]], [[apify-transcripts]], [[free-proxy-pools]], [[transcript-sources]] and [[youtube-caption-access]].
