@@ -5,7 +5,7 @@ sources: [trading/buffy-notes.md, trading/backtest-methods.md, trading/scoring.m
 tags: [trading]
 ---
 
-Multiple testing is the main trap in backtesting. When you try many rules, timeframes, windows and parameters, one lucky-looking result becomes more likely.
+Multiple testing is the main trap in backtesting. When you try many rules, timeframes, windows and parameters, one lucky-looking result becomes more likely. To keep the count honest, merge repeated claims before counting tests; see [[counting-one-idea-once]] and [[claim-merging-keys]].
 
 Our project tested 7 of 15 shortlist claims. Two are duplicate excerpts from one video, so they count as one test. No multiple-testing correction was applied to the backtest table. Buffy's notes put it plainly: with 7 claims tested, a 96th percentile is really about the 72nd.
 

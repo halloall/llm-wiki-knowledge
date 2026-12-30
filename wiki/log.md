@@ -1,5 +1,9 @@
 # Log
 
+## 2026-12-30 ingest: Counting ideas once, merging keys, not-a-rule and free proxy limits
+
+Added pages [[counting-one-idea-once]], [[claim-merging-keys]], [[not-a-rule]] and [[free-proxy-limits]]; linked them from [[overview]] and related method, proxy and rule pages.
+
 ## 2026-12-30 ingest: Chinese text, caption access, verbatim quotes and one-field-short rules
 
 Added pages [[chinese-trading-text]], [[youtube-caption-access]], [[keep-quotes-verbatim]] and [[one-field-short-rules]]; linked them from [[overview]] and related method, transcript and tool pages.

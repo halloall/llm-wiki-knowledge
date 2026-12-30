@@ -12,7 +12,7 @@ A rule needs all four parts to be testable:
 3. Target or exit.
 4. Asset plus timeframe.
 
-Without them it is an opinion, not a strategy.
+Without them it is an opinion, not a strategy. A trade case study or a personal position update is not a rule either; see [[not-a-rule]].
 
 The backtest spec marks each rule block with a one-line `basis` that names the transcript sentence or the plain reading chosen. `rule_source` is `quoted`, `inferred` or `mixed`. Mixed and inferred rules are our reading of the creator's words, so the result judges our reading as much as the creator's claim.
 

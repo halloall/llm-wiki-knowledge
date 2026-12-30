@@ -5,7 +5,7 @@ sources: [https://github.com/halloall/youtube-trading-credibility/blob/main/docs
 tags: [tools]
 ---
 
-A free proxy pool can fetch public pages from a machine whose own IP is blocked, at no cost. It is slow and unreliable, and some proxies are hostile. These rules keep the crawl useful, honest and safe. See [[yt-dlp-free-proxy]], [[monosans-proxy-list]] and [[proxifly-list]].
+A free proxy pool can fetch public pages from a machine whose own IP is blocked, at no cost. It is slow and unreliable, and some proxies are hostile. These rules keep the crawl useful, honest and safe. See [[free-proxy-limits]] for what a 10% success rate means for a large queue, and [[yt-dlp-free-proxy]], [[monosans-proxy-list]] and [[proxifly-list]].
 
 ## 1. Use lists that are tested automatically
 
