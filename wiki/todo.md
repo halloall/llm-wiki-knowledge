@@ -4,10 +4,7 @@
 
 ## Fix
 
-- No page named `keep-quotes-verbatim`, linked from [Chinese trading text for rule extraction](concepts/chinese-trading-text.md).
-- No page named `one-field-short-rules`, linked from [Chinese trading text for rule extraction](concepts/chinese-trading-text.md).
-- No page links to: [Chinese trading text for rule extraction](concepts/chinese-trading-text.md), [YouTube caption access in 2026](concepts/youtube-caption-access.md).
-- Links to no other page: [Chinese trading text for rule extraction](concepts/chinese-trading-text.md).
+- No page links to: [YouTube caption access in 2026](concepts/youtube-caption-access.md).
 
 ## Ideas (optional)
 
