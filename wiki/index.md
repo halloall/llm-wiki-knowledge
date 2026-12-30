@@ -4,6 +4,7 @@
 
 ## concepts
 
+- [Audit your own numbers](concepts/audit-your-own-numbers.md): An independent auditor that does not import the backtest engine reproduced 80 of 80 published values and all 6,418 trade rows, and still found stale forward data.
 - [Check price data before a backtest](concepts/check-price-data.md): Five data defects that change backtest results, how to detect each one, and the rule to record which data version a result used.
 - [Chinese trading text for rule extraction](concepts/chinese-trading-text.md): Five traits of Chinese trading text that break simple keyword matching, and why a fixed, pattern-matched vocabulary beats machine translation for rule extraction.
 - [Claim merging keys](concepts/claim-merging-keys.md): Two claims count as one idea only when source, asset, timeframe, direction, rule action and policy state all match; merging across assets or directions hides real differences.
@@ -21,8 +22,10 @@
 - [One-field-short rules](concepts/one-field-short-rules.md): When a rule statement misses one field (entry, exit, stop, timeframe or asset), mark that field missing with a written reason instead of guessing.
 - [Out-of-sample testing](concepts/out-of-sample-testing.md): Split the data in time and check whether a rule still works on the part it was not fitted to.
 - [Random-entry control](concepts/random-entry-control.md): Compare a rule against random entry dates with the same trade count, hold times and stop fractions.
+- [Read the text before you guess](concepts/reading-the-text-before-guessing.md): A missing period, threshold, stop or target must come from the creator's own words, with the exact sentence stored; a rule with a guessed number is not a test.
 - [Reusing public data safely](concepts/reusing-public-data.md): How to pull public Hugging Face datasets and exchange APIs, keep files small with Parquet compression, and keep large files out of normal git history.
 - [Same-bar stop-first rule](concepts/same-bar-stop-first.md): When a stop and a target are both touched in one bar, the backtest assumes the stop is hit first.
+- [Stale derived data after a price rebuild](concepts/stale-derived-data.md): A rebuilt price file left 160 of 160 Bitcoin forward returns stale while 1,189 other calls stayed correct; a SHA-256 and row count per price file makes this impossible to miss.
 - [Testable rule](concepts/testable-rule.md): A rule needs entry, stop or invalidation, target or exit, and asset plus timeframe to be testable.
 - [Testing a trading rule from a video or blog](concepts/testing-a-trading-rule.md): How to turn a spoken or written rule into an executable spec, and why most published rules cannot be tested as stated.
 - [Transcript sources and fallback order](concepts/transcript-sources.md): Try captions first, then a free download route, then speech-to-text last; check caption quality, record the route for every row, and inspect before marking a caption missing.
