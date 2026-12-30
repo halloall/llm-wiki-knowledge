@@ -29,4 +29,4 @@ The counts and the blocked-spec examples are on [[what-creators-leave-out]].
 
 ## Why record it
 
-Many creators describe entries but leave out exits. Recording the gap is useful information about the creator and keeps the test honest. A full list of blocks shows which rules cannot be tested as stated, and why, without turning a guess into a result.
+Many creators describe entries but leave out exits. Recording the gap is useful information about the creator and keeps the test honest. A full list of blocks shows which rules cannot be tested as stated, and why, without turning a guess into a result. The same principle applies to missing captions: inspect before you mark a row failed; see [[transcript-sources]].

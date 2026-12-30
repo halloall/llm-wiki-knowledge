@@ -22,4 +22,4 @@ tags: [tools]
 
 **Safety rule:** free proxies can read and change all traffic through them. Use them only to fetch public pages or public video. Never send a password, key, cookie or payment through a free proxy. Our proxy pool sends only the public watch URL and public video requests.
 
-See [[youtube-download-sources]].
+See [[free-proxy-pools]] for the safe pool rules, [[transcript-sources]] for the transcript fallback order, and [[youtube-download-sources]].

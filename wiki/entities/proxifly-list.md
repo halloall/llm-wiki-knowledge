@@ -13,4 +13,4 @@ tags: [tools]
 
 **Safety rule:** free proxies can read and change all traffic through them. Use them only to fetch public pages or public video. Never send a password, key, cookie or payment through a free proxy.
 
-See [[yt-dlp-free-proxy]] and [[youtube-download-sources]].
+See [[free-proxy-pools]] for the pool rules, [[yt-dlp-free-proxy]] and [[youtube-download-sources]].

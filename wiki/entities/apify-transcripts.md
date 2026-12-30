@@ -11,4 +11,4 @@ tags: [tools]
 
 **Where it fits:** first step for captions. For caption-less videos the order is Apify captions, then a generate API, then [[yt-dlp-free-proxy]] audio plus whisper, then the keyed savenow API as backup. Any API key stays in project secrets and is never printed or put in this wiki.
 
-See [[youtube-download-sources]].
+See [[transcript-sources]] for the full fallback order and quality checks, and [[youtube-download-sources]].
