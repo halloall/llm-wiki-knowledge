@@ -2,10 +2,6 @@
 
 # To do
 
-## Fix
-
-- No page links to: [YouTube caption access in 2026](concepts/youtube-caption-access.md).
-
 ## Ideas (optional)
 
 - Closely related but not linked: [Judging a backtest fairly](concepts/judging-a-backtest.md) and [Testing a trading rule from a video or blog](concepts/testing-a-trading-rule.md).
