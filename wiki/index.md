@@ -4,10 +4,12 @@
 
 ## concepts
 
+- [Check price data before a backtest](concepts/check-price-data.md): Five data defects that change backtest results, how to detect each one, and the rule to record which data version a result used.
 - [Cost-aware testing](concepts/cost-aware-testing.md): Keep fees and slippage in every test, because high-frequency rules can die from costs alone.
 - [Engine blocks worth having](concepts/engine-blocks.md): Reusable backtest rule blocks built for real claims, with their constants and the test results they produced.
 - [Fee sensitivity: test at two cost levels](concepts/fee-sensitivity.md): Run each rule at two fee levels and treat a rule that only works at the lower fee as weak.
 - [Forward bands: a separate track record](concepts/forward-bands.md): Score a creator's dated calls by forward return against a benchmark, with a minimum call count before trusting the band.
+- [Free proxy pools for honest crawling](concepts/free-proxy-pools.md): How to use free proxy lists safely: use tested lists, rotate on failure, cap retries, respect robots.txt, keep an honest bot user agent and never send logins through a proxy.
 - [Judging a backtest fairly](concepts/judging-a-backtest.md): Five checks that keep a backtest honest: random-entry control, walk-forward, costs, a 20-trade minimum and the multiple-testing count.
 - [Multiple testing](concepts/multiple-testing.md): The more claims you test, the more likely one looks good by luck, so the bar must rise with the number of tries.
 - [Out-of-sample testing](concepts/out-of-sample-testing.md): Split the data in time and check whether a rule still works on the part it was not fitted to.
