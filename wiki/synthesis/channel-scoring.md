@@ -63,3 +63,5 @@ The six claims are [[btc-daily-outside-bar]], [[macd-triple-divergence]] (15m an
 The generated scorecard covers 59 tested claims and 40,393 trades. On the 0 to 100 scale defined in `docs/scoring.md`, 投机实验室 is black at 2.21 with 20 tested claims and 25,739 trades; Quantified Strategies is black at 18.91 (23 claims, 6,900 trades), The Rumers black at 14.53 (3, 870), 罗尼交易指南 black at 6.95 (3, 2,353), PyQuant News black at 31.23 (7, 3,528), Algomatic Trading Database gray at 24.39 (2, 807), The Algorithmic Advantage gray at 58.13 (1, 196) and HangukQuant Research gray (0). The "11.2 of 40" line in [[buffy-notes]] is an older note and not the 0 to 100 scale; the scorecard does not use a 40-point scale.
 
 Forward bands are a separate track record and never change a backtest band. PyQuant News, Quantified Strategies and The Rumers stay black on the backtest yet have red forward bands at some horizons. See [[two-evidence-tracks]].
+
+For the current channels in each band, with their scores at 5 bp and 2 bp, see [[red-black-grey-labels]].

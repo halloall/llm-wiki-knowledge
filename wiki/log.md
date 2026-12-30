@@ -1,5 +1,9 @@
 # Log
 
+## 2026-12-30 ingest: Red, black and gray labels
+
+Added page [[red-black-grey-labels]] with the label meanings, the current counts (6 black, 6 gray, 0 red), each channel's score at 5 bp and 2 bp, why no channel is red yet and the gray and red warnings; linked it from [[overview]], [[two-evidence-tracks]], [[forward-bands]], [[channel-scoring]] and [[judging-a-backtest]].
+
 ## 2026-12-30 ingest: Testable claim rule and counts
 
 Added page [[testable-claim]] with the current testability rule, strict and block window rules, `distance_chars`, the 13,625 claim counts and three worked examples; linked it from [[overview]], [[testable-rule]], [[judging-a-backtest]], [[one-field-short-rules]], [[blocked-for-missing-number]] and [[keep-quotes-verbatim]].
