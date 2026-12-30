@@ -11,7 +11,7 @@ A rule is testable only when a program can decide every trade with no discretion
 
 1. Keep the exact source sentence and its context. The claim quote is the rule sentence plus two sentences before and after for a video (three for a blog post), capped at about 400 characters. The quote is source text, not a summary.
 2. Fill the fields: asset (mapped to a stored ticker or ETF proxy), timeframe, direction, entry rule, exit rule, stop rule, target rule and risk rule.
-3. Resolve every number and setting. For indicator rules, the rule card also needs data venue, bar alignment, indicator parameters, sizing, costs and robustness variants. The [[buffy-notes]] source `macd-triple-divergence` card is a full example.
+3. Resolve every number and setting. For indicator rules, the rule card also needs data venue, bar alignment, indicator parameters, sizing, costs and robustness variants. The [[buffy-notes]] source `macd-triple-divergence` card is a full example. Check the price data before any backtest and record which data version the result used; see [[check-price-data]] and [[reusing-public-data]].
 4. Mark the source of each block with a one-line `basis` and set `rule_source` to `quoted`, `inferred` or `mixed`. Mixed and inferred rules judge our reading as much as the creator's claim.
 5. If a detail is open, either use a documented default (`interpretation: default` plus a `defaults:` map) or mark the spec `blocked`. Never fill a number silently.
 

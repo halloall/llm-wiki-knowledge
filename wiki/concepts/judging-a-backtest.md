@@ -5,7 +5,7 @@ sources: [https://github.com/halloall/youtube-trading-credibility/blob/main/docs
 tags: [trading]
 ---
 
-A good-looking profit is not enough. These checks decide whether a result is evidence or luck. See [[random-entry-control]], [[out-of-sample-testing]], [[cost-aware-testing]], [[multiple-testing]] and [[same-bar-stop-first]].
+A good-looking profit is not enough. These checks decide whether a result is evidence or luck. First check the stored price data for gaps, close-only history, splits and venue mismatches; see [[check-price-data]]. Public data reuse rules are on [[reusing-public-data]]. See [[random-entry-control]], [[out-of-sample-testing]], [[cost-aware-testing]], [[multiple-testing]] and [[same-bar-stop-first]].
 
 ## 1. Random-entry percentile control
 
