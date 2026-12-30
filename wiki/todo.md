@@ -2,6 +2,10 @@
 
 # To do
 
+## Fix
+
+- No page links to: [Free proxy limits for a large download queue](concepts/free-proxy-limits.md).
+
 ## Ideas (optional)
 
 - Closely related but not linked: [Judging a backtest fairly](concepts/judging-a-backtest.md) and [Testing a trading rule from a video or blog](concepts/testing-a-trading-rule.md).

@@ -6,14 +6,18 @@
 
 - [Check price data before a backtest](concepts/check-price-data.md): Five data defects that change backtest results, how to detect each one, and the rule to record which data version a result used.
 - [Chinese trading text for rule extraction](concepts/chinese-trading-text.md): Five traits of Chinese trading text that break simple keyword matching, and why a fixed, pattern-matched vocabulary beats machine translation for rule extraction.
+- [Claim merging keys](concepts/claim-merging-keys.md): Two claims count as one idea only when source, asset, timeframe, direction, rule action and policy state all match; merging across assets or directions hides real differences.
 - [Cost-aware testing](concepts/cost-aware-testing.md): Keep fees and slippage in every test, because high-frequency rules can die from costs alone.
+- [Count one idea once](concepts/counting-one-idea-once.md): Repeated opinions across videos must be merged before testing, because a big pile of overlapping claims inflates the multiple-testing count and hides how many ideas were really tested.
 - [Engine blocks worth having](concepts/engine-blocks.md): Reusable backtest rule blocks built for real claims, with their constants and the test results they produced.
 - [Fee sensitivity: test at two cost levels](concepts/fee-sensitivity.md): Run each rule at two fee levels and treat a rule that only works at the lower fee as weak.
 - [Forward bands: a separate track record](concepts/forward-bands.md): Score a creator's dated calls by forward return against a benchmark, with a minimum call count before trusting the band.
+- [Free proxy limits for a large download queue](concepts/free-proxy-limits.md): A 10% success rate on free proxies means a large download queue drains very slowly; choose a paid balance, wait for free quota, or accept a slow drain.
 - [Free proxy pools for honest crawling](concepts/free-proxy-pools.md): How to use free proxy lists safely: use tested lists, rotate on failure, cap retries, respect robots.txt, keep an honest bot user agent and never send logins through a proxy.
 - [Judging a backtest fairly](concepts/judging-a-backtest.md): Five checks that keep a backtest honest: random-entry control, walk-forward, costs, a 20-trade minimum and the multiple-testing count.
 - [Keep quotes verbatim](concepts/keep-quotes-verbatim.md): Store the original sentence in its original characters as the evidence, and normalise only a separate copy for matching, dedup and ids.
 - [Multiple testing](concepts/multiple-testing.md): The more claims you test, the more likely one looks good by luck, so the bar must rise with the number of tries.
+- [Not a rule: trade examples and position updates](concepts/not-a-rule.md): Trade case studies and personal position updates cannot be backtested as rules; keep them visible with a written reason instead of deleting them.
 - [One-field-short rules](concepts/one-field-short-rules.md): When a rule statement misses one field (entry, exit, stop, timeframe or asset), mark that field missing with a written reason instead of guessing.
 - [Out-of-sample testing](concepts/out-of-sample-testing.md): Split the data in time and check whether a rule still works on the part it was not fitted to.
 - [Random-entry control](concepts/random-entry-control.md): Compare a rule against random entry dates with the same trade count, hold times and stop fractions.
