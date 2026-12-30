@@ -8,6 +8,7 @@ What we learned while building and testing trading ideas: tested trading rules, 
 - **Costs and failure:** [[fee-sensitivity]] shows why to test at two fee levels; [[why-spoken-rules-fail]] explains why most rules fail after costs.
 - **Forward calls and blocks:** [[forward-bands]] scores dated calls on a separate track; [[blocked-for-missing-number]] explains how to record a rule that lacks a number.
 - **Scoring:** [[channel-scoring]] explains the red, black and gray bands and why 投机实验室 scored black after six tested claims.
+- **Data and transcripts:** [[check-price-data]] covers the checks to run on price data before a backtest; [[reusing-public-data]] covers public datasets, exchange APIs, compression and file limits; [[free-proxy-pools]] covers safe crawling; [[transcript-sources]] covers the caption, download and speech-to-text order.
 - **Tools:** [[yt-dlp-free-proxy]], [[monosans-proxy-list]], [[proxifly-list]], [[faster-whisper]], [[apify-transcripts]] and [[smailpro]].
 
 The wiki started from the [[buffy-notes]], [[backtest-methods]], [[backtest-summary]], [[scoring]] and [[youtube-download-sources]] sources. Nothing here is investment advice.

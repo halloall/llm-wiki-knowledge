@@ -1,5 +1,9 @@
 # Log
 
+## 2026-12-30 ingest: Data checks, proxies, transcripts and public data reuse
+
+Added pages [[check-price-data]], [[free-proxy-pools]], [[transcript-sources]] and [[reusing-public-data]]; linked them from [[overview]] and related method, tool and source pages.
+
 ## 2026-12-30 ingest: Cost, failure, forward-band and blocked-rule lessons
 
 Added pages [[fee-sensitivity]], [[why-spoken-rules-fail]], [[forward-bands]] and [[blocked-for-missing-number]] from the trading-claim testing work; linked them from [[overview]] and related method pages.
