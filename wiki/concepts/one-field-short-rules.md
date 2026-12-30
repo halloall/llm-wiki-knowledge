@@ -5,7 +5,7 @@ sources: [https://github.com/halloall/youtube-trading-credibility/blob/main/docs
 tags: [trading]
 ---
 
-Many rule statements name most of a rule but miss one field: entry, exit or stop, timeframe, or asset. The honest move is to **record which field is missing, with a written reason**, and not fill it with a guess. See [[testable-rule]] for the fields a test needs and [[blocked-for-missing-number]] for the backtest block record. A missing period, threshold, stop or target may come only from the creator's own words, with the exact sentence stored; see [[reading-the-text-before-guessing]].
+Many rule statements name most of a rule but miss one field: entry, exit or stop, timeframe, or asset. The honest move is to **record which field is missing, with a written reason**, and not fill it with a guess. See [[testable-claim]] for the current testability rule, [[testable-rule]] for the fields a test needs and [[blocked-for-missing-number]] for the backtest block record. A missing period, threshold, stop or target may come only from the creator's own words, with the exact sentence stored; see [[reading-the-text-before-guessing]].
 
 ## The fields a rule needs
 
@@ -21,11 +21,12 @@ The rule extractor leaves an absent part as `None` and lists it in `testability_
 
 ## Check the wider text before you call a field missing
 
-A rule sentence can sit next to the sentence that names the asset, timeframe or stop. The extractor looks up to 1000 characters before and after the quote and fills a missing part **only** when that text states it. When it does, the claim records:
+A rule sentence can sit next to the sentence that names the asset, timeframe or stop. The extractor reads the claim's own paragraph, or a centered window of about 1,500 characters total (about 750 on each side), whichever is smaller, and fills a missing part **only** when that text states it. See [[testable-claim]] for the strict window, the block window and `distance_chars`. When a field is filled, the claim records:
 
 - `filled_from_context: true`
 - `context_fill_range`: the start and end of the slice it read
 - `context_fill_parts`: which parts came from outside the quote
+- `field_sources[field]`: the exact quote, `window` and `distance_chars`
 
 It never overwrites a part that the quote already has. Filling from context is not guessing: the words are in the source, and the claim says where they came from.
 

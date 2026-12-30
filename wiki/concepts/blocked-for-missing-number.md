@@ -5,7 +5,7 @@ sources: [https://github.com/halloall/youtube-trading-credibility/blob/main/docs
 tags: [trading]
 ---
 
-A rule cannot be tested when a number or setting it needs is not in the source. The honest move is to mark the spec **blocked** and name the exact missing item. Do not fill the gap with a guessed period, threshold, stop or asset. A blocked row is not a result, and it is not a pass or a fail. See [[one-field-short-rules]] for the case where a rule statement misses one field, and [[reading-the-text-before-guessing]] for the rule that a missing number must come from the creator's own words.
+A rule cannot be tested when a number or setting it needs is not in the source. The honest move is to mark the spec **blocked** and name the exact missing item. Do not fill the gap with a guessed period, threshold, stop or asset. A blocked row is not a result, and it is not a pass or a fail. See [[testable-claim]] for the current rule, [[one-field-short-rules]] for the case where a rule statement misses one field, and [[reading-the-text-before-guessing]] for the rule that a missing number must come from the creator's own words.
 
 ## What counts as missing
 

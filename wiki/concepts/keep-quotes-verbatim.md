@@ -5,7 +5,7 @@ sources: [https://github.com/halloall/youtube-trading-credibility/blob/main/docs
 tags: [tools]
 ---
 
-A claim extractor stores the sentence that carries the rule in the source's **original characters**, untouched. It normalises a **copy** only when it needs to compare text, deduplicate or build an id. See [[chinese-trading-text]] for the text traits this protects against.
+A claim extractor stores the sentence that carries the rule in the source's **original characters**, untouched. It normalises a **copy** only when it needs to compare text, deduplicate or build an id. See [[chinese-trading-text]] for the text traits this protects against, and [[testable-claim]] for which fields the stored quote must support.
 
 When a missing field is filled from the wider text, the exact sentence stays with the claim; see [[reading-the-text-before-guessing]].
 

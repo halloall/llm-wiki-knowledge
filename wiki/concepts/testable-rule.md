@@ -5,14 +5,14 @@ sources: [trading/buffy-notes.md, trading/backtest-methods.md, trading/backtest-
 tags: [trading]
 ---
 
-A rule needs all four parts to be testable:
+A rule needs all four parts to be testable. See [[testable-claim]] for the current extractor rule, counts and worked examples:
 
 1. Entry.
 2. Stop or invalidation.
 3. Target or exit.
 4. Asset plus timeframe.
 
-Without them it is an opinion, not a strategy. A trade case study or a personal position update is not a rule either; see [[not-a-rule]].
+Without them it is an opinion, not a strategy. A trade case study or a personal position update is not a rule either; see [[not-a-rule]]. The extractor also allows a written blog rule with entry and exit or stop, plus asset and timeframe, and does not require direction; see [[testable-claim]].
 
 The backtest spec marks each rule block with a one-line `basis` that names the transcript sentence or the plain reading chosen. `rule_source` is `quoted`, `inferred` or `mixed`. Mixed and inferred rules are our reading of the creator's words, so the result judges our reading as much as the creator's claim.
 

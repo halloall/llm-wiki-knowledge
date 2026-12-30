@@ -1,5 +1,9 @@
 # Log
 
+## 2026-12-30 ingest: Testable claim rule and counts
+
+Added page [[testable-claim]] with the current testability rule, strict and block window rules, `distance_chars`, the 13,625 claim counts and three worked examples; linked it from [[overview]], [[testable-rule]], [[judging-a-backtest]], [[one-field-short-rules]], [[blocked-for-missing-number]] and [[keep-quotes-verbatim]].
+
 ## 2026-12-30 ingest: Independent audit, stale derived data and reading the text first
 
 Added pages [[audit-your-own-numbers]], [[stale-derived-data]] and [[reading-the-text-before-guessing]]; linked them from [[overview]] and related method, data and rule pages.
