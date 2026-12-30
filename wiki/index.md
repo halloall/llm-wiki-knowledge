@@ -23,6 +23,7 @@
 - [Out-of-sample testing](concepts/out-of-sample-testing.md): Split the data in time and check whether a rule still works on the part it was not fitted to.
 - [Random-entry control](concepts/random-entry-control.md): Compare a rule against random entry dates with the same trade count, hold times and stop fractions.
 - [Read the text before you guess](concepts/reading-the-text-before-guessing.md): A missing period, threshold, stop or target must come from the creator's own words, with the exact sentence stored; a rule with a guessed number is not a test.
+- [Red, black and gray labels](concepts/red-black-grey-labels.md): What the three channel labels mean, the current count of 6 black, 6 gray and 0 red, each channel's score at 5 bp and 2 bp, and why no channel is red yet.
 - [Reusing public data safely](concepts/reusing-public-data.md): How to pull public Hugging Face datasets and exchange APIs, keep files small with Parquet compression, and keep large files out of normal git history.
 - [Same-bar stop-first rule](concepts/same-bar-stop-first.md): When a stop and a target are both touched in one bar, the backtest assumes the stop is hit first.
 - [Stale derived data after a price rebuild](concepts/stale-derived-data.md): A rebuilt price file left 160 of 160 Bitcoin forward returns stale while 1,189 other calls stayed correct; a SHA-256 and row count per price file makes this impossible to miss.
