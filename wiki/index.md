@@ -5,6 +5,7 @@
 ## concepts
 
 - [Check price data before a backtest](concepts/check-price-data.md): Five data defects that change backtest results, how to detect each one, and the rule to record which data version a result used.
+- [Chinese trading text for rule extraction](concepts/chinese-trading-text.md): Five traits of Chinese trading text that break simple keyword matching, and why a fixed, pattern-matched vocabulary beats machine translation for rule extraction.
 - [Cost-aware testing](concepts/cost-aware-testing.md): Keep fees and slippage in every test, because high-frequency rules can die from costs alone.
 - [Engine blocks worth having](concepts/engine-blocks.md): Reusable backtest rule blocks built for real claims, with their constants and the test results they produced.
 - [Fee sensitivity: test at two cost levels](concepts/fee-sensitivity.md): Run each rule at two fee levels and treat a rule that only works at the lower fee as weak.
@@ -23,6 +24,7 @@
 - [What creators leave out](concepts/what-creators-leave-out.md): The missing-parameter patterns that block backtests, with counts from the blocked-spec table and a checklist for creators.
 - [When a rule is blocked for a missing number](concepts/blocked-for-missing-number.md): When a creator never states a threshold, period, stop or asset, mark the rule blocked with the exact missing item instead of guessing.
 - [Why most spoken trading rules fail after costs](concepts/why-spoken-rules-fail.md): In a 188-spec sample most rules scored near or below the fee line, so check the random-entry percentile, not one big return.
+- [YouTube caption access in 2026](concepts/youtube-caption-access.md): Why cloud IPs get LOGIN_REQUIRED on YouTube, what a PO token is, and why audio download plus speech-to-text is the slow last fallback.
 
 ## entities
 
