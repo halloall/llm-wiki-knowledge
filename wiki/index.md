@@ -14,9 +14,11 @@
 - [Multiple testing](concepts/multiple-testing.md): The more claims you test, the more likely one looks good by luck, so the bar must rise with the number of tries.
 - [Out-of-sample testing](concepts/out-of-sample-testing.md): Split the data in time and check whether a rule still works on the part it was not fitted to.
 - [Random-entry control](concepts/random-entry-control.md): Compare a rule against random entry dates with the same trade count, hold times and stop fractions.
+- [Reusing public data safely](concepts/reusing-public-data.md): How to pull public Hugging Face datasets and exchange APIs, keep files small with Parquet compression, and keep large files out of normal git history.
 - [Same-bar stop-first rule](concepts/same-bar-stop-first.md): When a stop and a target are both touched in one bar, the backtest assumes the stop is hit first.
 - [Testable rule](concepts/testable-rule.md): A rule needs entry, stop or invalidation, target or exit, and asset plus timeframe to be testable.
 - [Testing a trading rule from a video or blog](concepts/testing-a-trading-rule.md): How to turn a spoken or written rule into an executable spec, and why most published rules cannot be tested as stated.
+- [Transcript sources and fallback order](concepts/transcript-sources.md): Try captions first, then a free download route, then speech-to-text last; check caption quality, record the route for every row, and inspect before marking a caption missing.
 - [Two evidence tracks: the rule test and the forward call](concepts/two-evidence-tracks.md): Backtest bands score executable rules; forward bands score dated calls, and the two verdicts can disagree.
 - [What creators leave out](concepts/what-creators-leave-out.md): The missing-parameter patterns that block backtests, with counts from the blocked-spec table and a checklist for creators.
 - [When a rule is blocked for a missing number](concepts/blocked-for-missing-number.md): When a creator never states a threshold, period, stop or asset, mark the rule blocked with the exact missing item instead of guessing.

@@ -2,11 +2,6 @@
 
 # To do
 
-## Fix
-
-- No page named `reusing-public-data`, linked from [Check price data before a backtest](concepts/check-price-data.md).
-- No page links to: [Check price data before a backtest](concepts/check-price-data.md), [Free proxy pools for honest crawling](concepts/free-proxy-pools.md).
-
 ## Ideas (optional)
 
 - Closely related but not linked: [Judging a backtest fairly](concepts/judging-a-backtest.md) and [Testing a trading rule from a video or blog](concepts/testing-a-trading-rule.md).
