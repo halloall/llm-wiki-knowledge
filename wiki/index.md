@@ -26,6 +26,7 @@
 - [Reusing public data safely](concepts/reusing-public-data.md): How to pull public Hugging Face datasets and exchange APIs, keep files small with Parquet compression, and keep large files out of normal git history.
 - [Same-bar stop-first rule](concepts/same-bar-stop-first.md): When a stop and a target are both touched in one bar, the backtest assumes the stop is hit first.
 - [Stale derived data after a price rebuild](concepts/stale-derived-data.md): A rebuilt price file left 160 of 160 Bitcoin forward returns stale while 1,189 other calls stayed correct; a SHA-256 and row count per price file makes this impossible to miss.
+- [Testable claim](concepts/testable-claim.md): The current rule for when a trading claim counts as testable, partly testable or not testable, with the field names, window rules and counts.
 - [Testable rule](concepts/testable-rule.md): A rule needs entry, stop or invalidation, target or exit, and asset plus timeframe to be testable.
 - [Testing a trading rule from a video or blog](concepts/testing-a-trading-rule.md): How to turn a spoken or written rule into an executable spec, and why most published rules cannot be tested as stated.
 - [Transcript sources and fallback order](concepts/transcript-sources.md): Try captions first, then a free download route, then speech-to-text last; check caption quality, record the route for every row, and inspect before marking a caption missing.
