@@ -7,6 +7,8 @@ tags: [tools]
 
 A claim extractor stores the sentence that carries the rule in the source's **original characters**, untouched. It normalises a **copy** only when it needs to compare text, deduplicate or build an id. See [[chinese-trading-text]] for the text traits this protects against.
 
+When a missing field is filled from the wider text, the exact sentence stays with the claim; see [[reading-the-text-before-guessing]].
+
 ## Why the stored quote stays verbatim
 
 - **It is the evidence.** Every field (`assets`, `timeframe`, `entry_rule`, `stop_rule`, and so on) is read from that window. A reviewer must be able to check the field against the transcript sentence.

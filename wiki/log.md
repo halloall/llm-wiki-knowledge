@@ -1,5 +1,9 @@
 # Log
 
+## 2026-12-30 ingest: Independent audit, stale derived data and reading the text first
+
+Added pages [[audit-your-own-numbers]], [[stale-derived-data]] and [[reading-the-text-before-guessing]]; linked them from [[overview]] and related method, data and rule pages.
+
 ## 2026-12-30 ingest: Counting ideas once, merging keys, not-a-rule and free proxy limits
 
 Added pages [[counting-one-idea-once]], [[claim-merging-keys]], [[not-a-rule]] and [[free-proxy-limits]]; linked them from [[overview]] and related method, proxy and rule pages.

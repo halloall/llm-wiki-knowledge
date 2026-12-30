@@ -5,7 +5,7 @@ sources: [https://github.com/halloall/youtube-trading-credibility/blob/main/docs
 tags: [trading]
 ---
 
-Many rule statements name most of a rule but miss one field: entry, exit or stop, timeframe, or asset. The honest move is to **record which field is missing, with a written reason**, and not fill it with a guess. See [[testable-rule]] for the fields a test needs and [[blocked-for-missing-number]] for the backtest block record.
+Many rule statements name most of a rule but miss one field: entry, exit or stop, timeframe, or asset. The honest move is to **record which field is missing, with a written reason**, and not fill it with a guess. See [[testable-rule]] for the fields a test needs and [[blocked-for-missing-number]] for the backtest block record. A missing period, threshold, stop or target may come only from the creator's own words, with the exact sentence stored; see [[reading-the-text-before-guessing]].
 
 ## The fields a rule needs
 

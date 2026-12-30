@@ -65,6 +65,6 @@ Every result must name the data version it used. Write these down with the resul
 4. **Gaps and repairs:** missing bars or sessions in the test window, and any repaired rows.
 5. **Version or commit:** the manifest entry, or the repository commit, so another person can load the exact same bars.
 
-The project keeps this in `data/manifest.json` and in the data notes. A result without its data version cannot be reproduced or compared with a later run. Public data reuse rules are on [[reusing-public-data]].
+The project keeps this in `data/manifest.json` and in the data notes. A result without its data version cannot be reproduced or compared with a later run. When a price file is rebuilt, derived files must be rebuilt too; a SHA-256 hash and row count per price file catch stale results; see [[stale-derived-data]]. An audit with separate code checks the stored numbers; see [[audit-your-own-numbers]]. Public data reuse rules are on [[reusing-public-data]].
 
 Links: [docs/data-quality.md](https://github.com/halloall/youtube-trading-credibility/blob/main/docs/data-quality.md), [docs/data.md](https://github.com/halloall/youtube-trading-credibility/blob/main/docs/data.md), [scripts/deep_validate.py](https://github.com/halloall/youtube-trading-credibility/blob/main/scripts/deep_validate.py).

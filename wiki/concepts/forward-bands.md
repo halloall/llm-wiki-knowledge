@@ -5,7 +5,7 @@ sources: [https://github.com/halloall/youtube-trading-credibility/blob/main/docs
 tags: [trading]
 ---
 
-A forward band is a track record built from what a creator said on a dated video or post. It measures the direction of the call after the call date, not whether an executable rule makes money. Keep it separate from the backtest track; see [[two-evidence-tracks]].
+A forward band is a track record built from what a creator said on a dated video or post. It measures the direction of the call after the call date, not whether an executable rule makes money. Keep it separate from the backtest track; see [[two-evidence-tracks]]. Forward returns are derived from daily price files, so a price rebuild needs a rescore and a freshness check; see [[stale-derived-data]].
 
 ## Method
 
