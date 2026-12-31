@@ -23,6 +23,6 @@ One basis point (bp) is 0.01% of the trade value. "Per side" means the fee is ch
 
 Report results at two cost levels. A rule that only works at the lower fee is a weak rule. Do not promote a rule because it crosses zero under a cheaper assumption. It must hold at the higher fee, or the result is a cost artifact.
 
-See [[judging-a-backtest]] for the full set of checks and [[testing-a-trading-rule]] for how rules are specified before a cost test.
+See [[judging-a-backtest]] for the full set of checks and [[testing-a-trading-rule]] for how rules are specified before a cost test. See [[what-survives-costs]] for the traits of 127 counted rules at 5 bp and 2 bp.
 
 Links: [docs/backtest-methods.md](https://github.com/halloall/youtube-trading-credibility/blob/main/docs/backtest-methods.md), [docs/backtest-status.md](https://github.com/halloall/youtube-trading-credibility/blob/main/docs/backtest-status.md).

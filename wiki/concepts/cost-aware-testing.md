@@ -13,6 +13,6 @@ A 15m rule with many trades dies from costs alone. [[macd-triple-divergence]] on
 
 Shorts do not include borrow costs, funding, futures basis or liquidation rules. That makes short results optimistic. No market impact beyond one tick per fill, no partial fills and no taxes are modeled. When stop and target are touched in the same bar, the test assumes the stop first; see [[same-bar-stop-first]].
 
-Test each rule at two fee levels to see how much of the result depends on the cost assumption; see [[fee-sensitivity]]. Most spoken rules end near or below the fee line; see [[why-spoken-rules-fail]].
+Test each rule at two fee levels to see how much of the result depends on the cost assumption; see [[fee-sensitivity]]. Most spoken rules end near or below the fee line; see [[why-spoken-rules-fail]]. See [[what-survives-costs]] for the traits of rules that pass at both fee levels.
 
 See [[backtest-methods]] and [[backtest-results]].

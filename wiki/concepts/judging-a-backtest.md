@@ -30,7 +30,7 @@ Every backtest result used for scoring is net of:
 - Fixed risk of **1% of current equity** to the initial stop, with notional capped at **1x equity** (no leverage, no margin).
 - No borrow costs, funding, futures basis, taxes, partial fills or price adjustments. Short results are therefore optimistic.
 
-Costs change the answer. The `macd-triple-divergence` 15m test made 3,272 trades and returned **-96.6% with costs** versus **-11.8% without costs**. See the [results table](https://github.com/halloall/youtube-trading-credibility/blob/main/docs/strategies/macd-triple-divergence-results.md). Test at two fee levels and treat a rule that only works at the lower fee as weak; see [[fee-sensitivity]]. For the pattern across a sample of rules, see [[why-spoken-rules-fail]].
+Costs change the answer. The `macd-triple-divergence` 15m test made 3,272 trades and returned **-96.6% with costs** versus **-11.8% without costs**. See the [results table](https://github.com/halloall/youtube-trading-credibility/blob/main/docs/strategies/macd-triple-divergence-results.md). Test at two fee levels and treat a rule that only works at the lower fee as weak; see [[fee-sensitivity]]. For the pattern across a sample of rules, see [[why-spoken-rules-fail]]. For the traits of rules that pass at both fee levels, see [[what-survives-costs]].
 
 ## 4. A 20-trade minimum
 

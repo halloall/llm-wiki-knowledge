@@ -23,4 +23,4 @@ Spoken and written trading rules often sound profitable because the speaker show
 
 ## Lesson
 
-Treat a single big backtest number with care. Check the random-entry percentile, not the raw return. Most rules fail after costs, and the rare big winner is a reason to look harder, not to trust the number.
+Treat a single big backtest number with care. Check the random-entry percentile, not the raw return. Most rules fail after costs, and the rare big winner is a reason to look harder, not to trust the number. See [[what-survives-costs]] for the traits of rules that pass at both fee levels.
