@@ -33,6 +33,7 @@
 - [Transcript sources and fallback order](concepts/transcript-sources.md): Try captions first, then a free download route, then speech-to-text last; check caption quality, record the route for every row, and inspect before marking a caption missing.
 - [Two evidence tracks: the rule test and the forward call](concepts/two-evidence-tracks.md): Backtest bands score executable rules; forward bands score dated calls, and the two verdicts can disagree.
 - [What creators leave out](concepts/what-creators-leave-out.md): The missing-parameter patterns that block backtests, with counts from the blocked-spec table and a checklist for creators.
+- [What holds up after trading costs](concepts/what-survives-costs.md): Across 127 counted rules, 55 pass at both fee levels; longer holds, no fixed price stop and smaller trade samples are hints of survival.
 - [When a rule is blocked for a missing number](concepts/blocked-for-missing-number.md): When a creator never states a threshold, period, stop or asset, mark the rule blocked with the exact missing item instead of guessing.
 - [Why most spoken trading rules fail after costs](concepts/why-spoken-rules-fail.md): In a 188-spec sample most rules scored near or below the fee line, so check the random-entry percentile, not one big return.
 - [YouTube caption access in 2026](concepts/youtube-caption-access.md): Why cloud IPs get LOGIN_REQUIRED on YouTube, what a PO token is, and why audio download plus speech-to-text is the slow last fallback.
