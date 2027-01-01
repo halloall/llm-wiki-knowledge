@@ -18,6 +18,7 @@
 - [Judging a backtest fairly](concepts/judging-a-backtest.md): Five checks that keep a backtest honest: random-entry control, walk-forward, costs, a 20-trade minimum and the multiple-testing count.
 - [Keep quotes verbatim](concepts/keep-quotes-verbatim.md): Store the original sentence in its original characters as the evidence, and normalise only a separate copy for matching, dedup and ids.
 - [Multiple testing](concepts/multiple-testing.md): The more claims you test, the more likely one looks good by luck, so the bar must rise with the number of tries.
+- [Naive intraday long rules fail after costs](concepts/intraday-long-rule-fails.md): Two simple intraday long rules from 投机实验室 lose badly at 5 bp and still lose at 2 bp; many trades let fees and slippage compound.
 - [Not a rule: trade examples and position updates](concepts/not-a-rule.md): Trade case studies and personal position updates cannot be backtested as rules; keep them visible with a written reason instead of deleting them.
 - [One-field-short rules](concepts/one-field-short-rules.md): When a rule statement misses one field (entry, exit, stop, timeframe or asset), mark that field missing with a written reason instead of guessing.
 - [Out-of-sample testing](concepts/out-of-sample-testing.md): Split the data in time and check whether a rule still works on the part it was not fitted to.
