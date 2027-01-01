@@ -25,4 +25,6 @@ Report results at two cost levels. A rule that only works at the lower fee is a 
 
 See [[judging-a-backtest]] for the full set of checks and [[testing-a-trading-rule]] for how rules are specified before a cost test. See [[what-survives-costs]] for the traits of 127 counted rules at 5 bp and 2 bp.
 
+See [[intraday-long-rule-fails]] for two intraday long rules that lose at 5 bp and still lose at 2 bp.
+
 Links: [docs/backtest-methods.md](https://github.com/halloall/youtube-trading-credibility/blob/main/docs/backtest-methods.md), [docs/backtest-status.md](https://github.com/halloall/youtube-trading-credibility/blob/main/docs/backtest-status.md).

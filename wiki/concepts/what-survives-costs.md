@@ -29,6 +29,8 @@ All 55 rules that pass at 5 bp also pass at 2 bp. Only 12 rules change verdict b
 
 **Five-minute bars fail.** None of the 10 five-minute rules pass at both cost levels (0 of 10). Nine trade SPY or QQQ index ETFs and one trades BTC-USD.
 
+For two counted intraday long rules that fail at both fee levels, see [[intraday-long-rule-fails]].
+
 **No clear effect.** Direction (long or short), asset class (stocks, crypto and others) and daily versus other bars do not show a clear effect on whether a rule passes.
 
 ## What this means
