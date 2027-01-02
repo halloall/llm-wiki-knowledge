@@ -1,7 +1,7 @@
 ---
 title: "Audit your own numbers"
 summary: "An independent auditor that does not import the backtest engine reproduced 80 of 80 published values and all 6,418 trade rows, and still found stale forward data."
-sources: [https://github.com/halloall/youtube-trading-credibility/blob/main/docs/audit.md, https://github.com/halloall/youtube-trading-credibility/blob/main/scripts/audit/replay.py, https://github.com/halloall/youtube-trading-credibility/blob/main/scripts/audit/audit_backtests.py, https://github.com/halloall/youtube-trading-credibility/blob/main/scripts/audit/audit_forward.py]
+sources: [https://github.com/halloall/youtube-trading-credibility/blob/main/docs/audit.md, https://github.com/halloall/youtube-trading-credibility/blob/main/scripts/audit/replay.py, https://github.com/halloall/youtube-trading-credibility/blob/main/scripts/audit/audit_backtests.py, https://github.com/halloall/youtube-trading-credibility/blob/main/scripts/audit/audit_forward.py, chat-notes-forward-scoring-and-transcript-quality.md]
 tags: [trading]
 ---
 
@@ -26,6 +26,10 @@ The matched column is strong evidence that the engine does what the specs say, a
 The auditor also checked the forward calls. Most matched, but **every Bitcoin forward return was stale** after the Bitcoin price file was rebuilt. See [[stale-derived-data]] for the numbers and the fix.
 
 It also marked the limit of its own check: it recomputed the scorecard scores from the stored drawdown, random-entry and out-of-sample parts. It did not recompute those parts from raw data. A passing audit covers what it re-derived, nothing more.
+
+## Check your own examples too
+
+The audit also covers the examples written in the docs. One video the docs quoted as a sample, `946sFU0XHCc`, was not in the stored transcripts at all: captions are off and its text came from a one-off API test. The docs line was corrected so nobody trusts a number that was never stored. When a doc quotes a number, check the stored file behind it. See [[transcript-sources]].
 
 ## Why separate code beats re-running the engine
 

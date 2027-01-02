@@ -1,7 +1,7 @@
 ---
 title: "Transcript sources and fallback order"
 summary: "Try captions first, then a free download route, then speech-to-text last; check caption quality, record the route for every row, and inspect before marking a caption missing."
-sources: [https://github.com/halloall/youtube-trading-credibility/blob/main/docs/youtube-extraction.md, https://github.com/halloall/youtube-trading-credibility/blob/main/src/youtube/quality.py, https://github.com/halloall/youtube-trading-credibility/blob/main/src/youtube/constants.py, https://github.com/halloall/youtube-trading-credibility/blob/main/docs/youtube-download-sources.md]
+sources: [https://github.com/halloall/youtube-trading-credibility/blob/main/docs/youtube-extraction.md, https://github.com/halloall/youtube-trading-credibility/blob/main/src/youtube/quality.py, https://github.com/halloall/youtube-trading-credibility/blob/main/src/youtube/constants.py, https://github.com/halloall/youtube-trading-credibility/blob/main/docs/youtube-download-sources.md, chat-notes-forward-scoring-and-transcript-quality.md]
 tags: [tools]
 ---
 
@@ -27,6 +27,16 @@ A stored transcript is not correct just because it has text. Compare the text an
 | `repetitive` | One sentence of 20 or more characters repeats at least 5 times and is at least 20% of the text |
 
 Also clean the caption format before storing: remove markup and rolling auto-caption duplicates, and join split Latin acronyms in CJK text. Before speech-to-text, verify the audio file: it exists, is above 100 KB, starts with the expected file header (`ftyp`), and its duration is within max(30 s, 15%) of the catalog duration. A bad file rejects the source that delivered it.
+
+## What to do with a flagged transcript
+
+A quality flag marks a transcript for caution. It is not a reason to delete it.
+
+- **Report only.** The check writes `data/youtube/quality_report.json` and `quality_report.md`, plus a side file `data/youtube/quality_flags.json` keyed by video id. It never edits or deletes a transcript, and it does not change the catalog. The claim extractor reads the side file.
+- **Skip `empty`, down-weight the rest.** The claim extractor skips transcripts flagged `empty`. For `too_short` and `truncated` it lowers claim confidence by 0.2, with a floor of 0. A flagged transcript can still give a claim, at lower confidence.
+- **Tune the rule against real speech.** The `repetitive` rule gave 73 false positives from normal fillers such as "Yeah." or "Look at that." until it needed a 20-character minimum, at least 5 repeats and at least 20% of the text. Re-check a new flag rule on stored transcripts before trusting its count.
+- **A low flag count is a result.** On 2026-12-29, 6 of 637 stored transcripts were flagged (2 `too_short`, 4 `truncated`) and 0 were `empty` or `repetitive`. That says the stored transcripts are mostly sound.
+- **Add a `--since` filter** so a weekly run checks only transcripts stored after a date and does not re-flag old history.
 
 ## Record the route for every row
 
